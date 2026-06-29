@@ -1,0 +1,23 @@
+# ===== Segredos — NUNCA subir pro Git =====
+.env
+.env.local
+*.env
+
+# ===== Backend (Python/Flask) =====
+backend/__pycache__/
+backend/*.pyc
+backend/venv/
+backend/.venv/
+# database.db e uploads/ são mantidos no repo de propósito (dados de
+# exemplo prontos pra quem clonar o projeto não precisar recriar nada).
+
+# ===== App mobile (Expo/React Native) =====
+app_mobile/node_modules/
+app_mobile/.expo/
+app_mobile/dist/
+app_mobile/npm-debug.*
+app_mobile/*.log
+
+# ===== Sistema =====
+.DS_Store
+Thumbs.db
